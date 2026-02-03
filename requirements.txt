@@ -1,0 +1,11 @@
+# CLI Framework
+rich
+click
+
+# Logging & Processing
+loguru
+pydantic
+python-dotenv
+
+# Testing
+pytest

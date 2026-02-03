@@ -1,0 +1,24 @@
+tool_metadata:
+  name: "Agent AD Assessment Tool"
+  version: "0.1.0"
+
+detectors:
+  claims_detector:
+    enabled: true
+    threshold_high: 2
+    confidence_base: 0.9
+
+scoring:
+  weights:
+    claims: 1.0
+    urgency: 1.2
+  algorithm: "weighted_average"
+
+output:
+  directory: "output/"
+  format: "json" # json, markdown
+  verbosity: "info"
+
+logging:
+  level: "DEBUG"
+  file: "logs/audit.log"
